@@ -69,7 +69,7 @@ const Shelves = (() => {
     const plate = index === 0 ? `${r.name} &middot; ${r.note} &middot; ${r.range}` : `${r.name} &middot; continued`;
     return `<div class="row ${r.key}">
       <div class="books">${inside}</div>
-      <div class="edge" style="background-image:url(assets/strips/${GENRES[genre].carving || genre}-${r.key}.webp)">
+      <div class="edge" style="background-image:url(${GENRES[genre].carving || genre}-${r.key}.webp)">
         <span class="plate">${plate}</span>
       </div>
     </div>`;

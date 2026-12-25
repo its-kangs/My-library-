@@ -8,7 +8,7 @@
 const Pet = (() => {
   const SLEEP_AFTER = 7 * 24 * 60 * 60 * 1000;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const file = name => `assets/pets/${name}.webp`;
+  const file = name => `${name}.webp`;
 
   let wrap, img, bubble, genre, tapCount = 0, awake = false;
   let bubbleTimer, poseTimer, roamTimer, finishedIn = () => 0;

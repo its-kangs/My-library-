@@ -1,6 +1,6 @@
 /* ------------------------------------------------------------------
    cloud.js: sign in, and keep your library in an online database.
-   Uses Supabase (see README). If js/config.js is empty, this does
+   Uses Supabase (see README). If config.js is empty, this does
    nothing and the site stays a browser-only library.
 
    How syncing works:
@@ -30,7 +30,7 @@ const Cloud = (() => {
     if (window.supabase && window.supabase.createClient) return Promise.resolve();
     return new Promise((resolve, reject) => {
       const s = document.createElement('script');
-      s.src = 'js/vendor/supabase.js';
+      s.src = 'supabase.js';
       s.onload = resolve;
       s.onerror = () => reject(new Error('Could not load the sign-in code.'));
       document.head.appendChild(s);

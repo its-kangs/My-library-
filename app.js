@@ -42,6 +42,7 @@
     const n = Shelves.render(el, genre, books(), { sort: Store.sort() });
     $('#genreTitle').textContent = GENRES[genre].label;
     $('#genreCount').textContent = `${n} finished`;
+    $('#welcome').hidden = books().length > 0;
     $('#rmGenre').hidden = !GENRES[genre].custom;
     $('#rmGenre').textContent = 'Remove this genre';
     lastWidth = el.clientWidth;
@@ -277,7 +278,7 @@
     let petTouched = false, colorTouched = false;
     const preview = () => {
       const k = f('gCarve').value;
-      f('gPrev').style.backgroundImage = `url(assets/strips/${k}-top.webp)`;
+      f('gPrev').style.backgroundImage = `url(${k}-top.webp)`;
       if (!petTouched) f('gPet').value = k;
       if (!colorTouched) f('gColor').value = GENRES[k].theme.accent;
     };
@@ -452,7 +453,7 @@
     resizeTimer = setTimeout(() => { if (drawn && Math.abs($('#rows').clientWidth - lastWidth) > 24) renderShelf(false); }, 200);
   });
 
-  /* ---------- your account (only when sign-in is switched on in js/config.js) ---------- */
+  /* ---------- your account (only when sign-in is switched on in config.js) ---------- */
   function renderAccount() {
     const el = $('#account'), note = $('#saveNote');
     if (!Cloud.enabled()) { el.hidden = true; return; }

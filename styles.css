@@ -3,9 +3,9 @@
    The genre colours (--from, --to, --accent) are set by app.js.
 ------------------------------------------------------------------- */
 /* Fonts are bundled in assets/fonts so the site works offline too. */
-@font-face { font-family: 'Cormorant Garamond'; font-weight: 400 500; font-display: swap; src: url(../assets/fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Cormorant Garamond'; font-weight: 600; font-display: swap; src: url(../assets/fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2'); }
-@font-face { font-family: 'Pinyon Script'; font-weight: 400; font-display: swap; src: url(../assets/fonts/pinyon-script-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 400 500; font-display: swap; src: url(cormorant-garamond-latin-500-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 600; font-display: swap; src: url(cormorant-garamond-latin-600-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Pinyon Script'; font-weight: 400; font-display: swap; src: url(pinyon-script-latin-400-normal.woff2) format('woff2'); }
 
 @property --from   { syntax: '<color>'; inherits: true; initial-value: #4A2630; }
 @property --to     { syntax: '<color>'; inherits: true; initial-value: #1d0c12; }
@@ -219,7 +219,7 @@ dialog input[type="color"] { height: 38px; padding: 2px; }
 .loading { padding: 40px 0; text-align: center; }
 
 /* ---------- logo and welcome note ---------- */
-h1.brand { line-height: 0; text-shadow: none; }
+h1.brand { line-height: 1.1; text-shadow: none; }
 h1.brand img { display: block; height: 64px; width: auto; max-width: 100%; }
 .welcome { margin: 0 0 14px; padding: 14px 16px; background: rgba(0, 0, 0, .3); border: .5px dashed var(--gold); border-radius: 10px; font-size: 18px; line-height: 1.4; }
 
